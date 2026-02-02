@@ -19,9 +19,5 @@
       "src": "/(.*)",
       "dest": "/chat-interface.html"
     }
-  ],
-  "env": {
-    "DASHSCOPE_API_KEY": "@dashscope-api-key",
-    "DASHSCOPE_APP_ID": "@dashscope-app-id"
-  }
+  ]
 }
