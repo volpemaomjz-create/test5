@@ -1,0 +1,27 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "chat-interface.html",
+      "use": "@vercel/static"
+    },
+    {
+      "src": "api/**/*.js",
+      "use": "@vercel/node"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/api/(.*)",
+      "dest": "/api/$1"
+    },
+    {
+      "src": "/(.*)",
+      "dest": "/chat-interface.html"
+    }
+  ],
+  "env": {
+    "DASHSCOPE_API_KEY": "@dashscope-api-key",
+    "DASHSCOPE_APP_ID": "@dashscope-app-id"
+  }
+}
